@@ -1,0 +1,18 @@
+{
+  "name": "projeto_lpoo",
+  "version": "1.0.0",
+  "main": "principal.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "delay": "^6.0.0",
+    "moment": "^2.30.1",
+    "prompt-sync": "^4.2.0"
+  }
+}
